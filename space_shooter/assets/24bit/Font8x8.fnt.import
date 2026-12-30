@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://c75l4taflui73"
+path="res://.godot/imported/Font8x8.fnt-dbd410eff1c8d3acce00689bb98c03e4.fontdata"
+
+[deps]
+
+source_file="res://assets/24bit/Font8x8.fnt"
+dest_files=["res://.godot/imported/Font8x8.fnt-dbd410eff1c8d3acce00689bb98c03e4.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

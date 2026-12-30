@@ -1,0 +1,17 @@
+Copyright (c) 2026 Jatanjeet Singh and the godot-space-shooter team
+All rights reserved.
+
+This repository is shared publicly as a portfolio piece. You are welcome to
+read the code, but no licence is granted to copy, modify, distribute or reuse
+it.
+
+Third-party material is not covered by this notice and stays under its owners'
+terms:
+
+- The sprites, tiles, fonts and logos in space_shooter/assets come from
+  Xenon 2 and Xenon 2000 and belong to their copyright owners. No rights to
+  them are claimed or granted here.
+- The music and sound effects in space_shooter/assets/audio belong to their
+  authors. See "Credits" in README.md.
+
+Contact: jsgk1056@gmail.com

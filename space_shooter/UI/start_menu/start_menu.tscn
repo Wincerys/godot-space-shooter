@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://cd26holult0tp"]
+
+[ext_resource type="Script" uid="uid://dseb4camx61np" path="res://scripts/ui/StartMenu.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://b5wjwbu8pa7w2" path="res://assets/24bit/galaxy2.bmp" id="2"]
+[ext_resource type="Texture2D" uid="uid://bqmf2aiy2ye7o" path="res://assets/24bit/Xlogo.png" id="3"]
+[ext_resource type="Theme" uid="uid://bvjfbxx257jjg" path="res://UI/start_menu/retro_theme.tres" id="4"]
+
+[node name="StartMenu" type="Control" unique_id=146275603]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("4")
+script = ExtResource("1")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1201512004]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2047772401]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1649061481]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="TitleLogo" type="TextureRect" parent="CenterContainer/VBoxContainer" unique_id=29893881]
+custom_minimum_size = Vector2(420, 189)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PressStartLabel" type="Label" parent="CenterContainer/VBoxContainer" unique_id=539070038]
+layout_mode = 2
+text = "PRESS FIRE TO START"
+horizontal_alignment = 1
+
+[node name="MenuContainer" type="VBoxContainer" parent="CenterContainer/VBoxContainer" unique_id=1235836228]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="StartButton" type="Button" parent="CenterContainer/VBoxContainer/MenuContainer" unique_id=2100924148]
+layout_mode = 2
+text = "START GAME"
+
+[node name="OptionsButton" type="Button" parent="CenterContainer/VBoxContainer/MenuContainer" unique_id=361702403]
+layout_mode = 2
+text = "OPTIONS"
+
+[node name="HighScoresButton" type="Button" parent="CenterContainer/VBoxContainer/MenuContainer" unique_id=310807090]
+layout_mode = 2
+text = "HIGH SCORES"
+
+[node name="AchievementsButton" type="Button" parent="CenterContainer/VBoxContainer/MenuContainer" unique_id=635860977]
+layout_mode = 2
+text = "ACHIEVEMENTS"
+
+[node name="PowerIndexButton" type="Button" parent="CenterContainer/VBoxContainer/MenuContainer" unique_id=1581950343]
+layout_mode = 2
+text = "POWER INDEX
+"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/VBoxContainer/MenuContainer" unique_id=755744916]
+layout_mode = 2
+text = "QUIT"
+
+[node name="HoverSFX" type="AudioStreamPlayer" parent="." unique_id=496000668]
+
+[node name="SelectSFX" type="AudioStreamPlayer" parent="." unique_id=537668355]

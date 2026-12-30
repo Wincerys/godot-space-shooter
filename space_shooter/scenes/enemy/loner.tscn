@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cmpcdvxnylaal"]
+
+[ext_resource type="Script" uid="uid://beo8wf4rk41y" path="res://scripts/enemy/Loner.cs" id="1"]
+
+[sub_resource type="CircleShape2D" id="Shape_loner"]
+radius = 26.0
+
+[node name="Loner" type="Area2D" unique_id=1218275033]
+scale = Vector2(1.8, 1.8)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1")
+
+[node name="LonerSprite" type="Sprite2D" parent="." unique_id=84277974]
+texture_filter = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1433202868]
+shape = SubResource("Shape_loner")

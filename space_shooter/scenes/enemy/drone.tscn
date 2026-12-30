@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://dinf0j4uvcau3"]
+
+[ext_resource type="Script" uid="uid://bvbkqfgohfx5o" path="res://scripts/enemy/Drone.cs" id="1_b4lrp"]
+[ext_resource type="Texture2D" uid="uid://n57nqolc5r8c" path="res://assets/24bit/drone.png" id="1_ef4on"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b4lrp"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ng0qo"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5uqak"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oa31p"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hcr1t"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b6exj"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2omig"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oarit"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hyc38"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jw4eq"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d56uc"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_re315"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(96, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hgsxg"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(128, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dlhec"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(160, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u5uyk"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(192, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qkkbk"]
+atlas = ExtResource("1_ef4on")
+region = Rect2(224, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u4qwp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b4lrp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ng0qo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5uqak")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oa31p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hcr1t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b6exj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2omig")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oarit")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hyc38")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jw4eq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d56uc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_re315")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hgsxg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dlhec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u5uyk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qkkbk")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 12.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sj6ps"]
+radius = 15.0
+
+[node name="Drone" type="Area2D" unique_id=1072635685]
+scale = Vector2(1.5, 1.5)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_b4lrp")
+
+[node name="DroneSprite" type="AnimatedSprite2D" parent="." unique_id=1358099991]
+sprite_frames = SubResource("SpriteFrames_u4qwp")
+animation = &"fly"
+autoplay = "fly"
+frame = 4
+frame_progress = 0.64157283
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1023544262]
+shape = SubResource("CircleShape2D_sj6ps")
+
+[node name="ShotCue" type="Polygon2D" parent="."]
+visible = false
+position = Vector2(0, 14)
+z_index = 1
+color = Color(1, 0.65, 0.15, 1)
+polygon = PackedVector2Array(0, -5, 5, 0, 0, 5, -5, 0)

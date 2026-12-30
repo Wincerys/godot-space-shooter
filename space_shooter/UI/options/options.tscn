@@ -1,0 +1,187 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/OptionsMenu.cs" id="1"]
+[ext_resource type="Texture2D" path="res://assets/24bit/galaxy2.bmp" id="2"]
+[ext_resource type="Theme" path="res://UI/start_menu/retro_theme.tres" id="3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_checkbox"]
+
+[node name="OptionsMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("3")
+script = ExtResource("1")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(460, 0)
+layout_mode = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 28
+text = "OPTIONS"
+
+[node name="SettingsList" type="VBoxContainer" parent="CenterContainer/VBoxContainer"]
+custom_minimum_size = Vector2(460, 0)
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="MasterRow" type="HBoxContainer" parent="CenterContainer/VBoxContainer/SettingsList"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="MasterLabel" type="Label" parent="CenterContainer/VBoxContainer/SettingsList/MasterRow"]
+custom_minimum_size = Vector2(170, 0)
+layout_mode = 2
+text = "MASTER VOLUME"
+
+[node name="MasterSlider" type="HSlider" parent="CenterContainer/VBoxContainer/SettingsList/MasterRow"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+focus_mode = 2
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 80.0
+
+[node name="MasterValue" type="Label" parent="CenterContainer/VBoxContainer/SettingsList/MasterRow"]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+horizontal_alignment = 2
+clip_text = true
+text = "80%"
+
+[node name="MusicRow" type="HBoxContainer" parent="CenterContainer/VBoxContainer/SettingsList"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="MusicLabel" type="Label" parent="CenterContainer/VBoxContainer/SettingsList/MusicRow"]
+custom_minimum_size = Vector2(170, 0)
+layout_mode = 2
+text = "MUSIC VOLUME"
+
+[node name="MusicSlider" type="HSlider" parent="CenterContainer/VBoxContainer/SettingsList/MusicRow"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+focus_mode = 2
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 80.0
+
+[node name="MusicValue" type="Label" parent="CenterContainer/VBoxContainer/SettingsList/MusicRow"]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+horizontal_alignment = 2
+clip_text = true
+text = "80%"
+
+[node name="SfxRow" type="HBoxContainer" parent="CenterContainer/VBoxContainer/SettingsList"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SfxLabel" type="Label" parent="CenterContainer/VBoxContainer/SettingsList/SfxRow"]
+custom_minimum_size = Vector2(170, 0)
+layout_mode = 2
+text = "SFX VOLUME"
+
+[node name="SfxSlider" type="HSlider" parent="CenterContainer/VBoxContainer/SettingsList/SfxRow"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+focus_mode = 2
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+value = 80.0
+
+[node name="SfxValue" type="Label" parent="CenterContainer/VBoxContainer/SettingsList/SfxRow"]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+horizontal_alignment = 2
+clip_text = true
+text = "80%"
+
+[node name="FullscreenRow" type="HBoxContainer" parent="CenterContainer/VBoxContainer/SettingsList"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="FullscreenLabel" type="Label" parent="CenterContainer/VBoxContainer/SettingsList/FullscreenRow"]
+custom_minimum_size = Vector2(170, 0)
+layout_mode = 2
+text = "FULLSCREEN"
+
+[node name="FullscreenCheckBox" type="CheckBox" parent="CenterContainer/VBoxContainer/SettingsList/FullscreenRow"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 2
+button_pressed = false
+theme_override_styles/normal = SubResource("StyleBoxEmpty_checkbox")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_checkbox")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_checkbox")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_checkbox")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_checkbox")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_checkbox")
+theme_override_colors/font_color = Color(0.8, 0.9, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.95, 0.7, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(1, 0.95, 0.7, 1)
+text = "OFF"
+
+[node name="FullscreenValue" type="Label" parent="CenterContainer/VBoxContainer/SettingsList/FullscreenRow"]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+horizontal_alignment = 2
+clip_text = true
+text = ""
+
+[node name="ButtonRow" type="HBoxContainer" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 16
+
+[node name="ResetButton" type="Button" parent="CenterContainer/VBoxContainer/ButtonRow"]
+layout_mode = 2
+focus_mode = 2
+text = "RESET"
+
+[node name="BackButton" type="Button" parent="CenterContainer/VBoxContainer/ButtonRow"]
+layout_mode = 2
+focus_mode = 2
+text = "BACK"

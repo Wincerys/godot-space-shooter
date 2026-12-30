@@ -1,0 +1,38 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/managers/MusicManager.cs" id="1"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/boss_intro.ogg" id="2"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/boss_verse.ogg" id="3"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/boss_neuro.ogg" id="4"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/boss_breakdown.ogg" id="5"]
+[ext_resource type="AudioStream" path="res://assets/audio/music/boss_piano.ogg" id="6"]
+
+[node name="MusicManager" type="Node"]
+process_mode = 3
+script = ExtResource("1")
+
+[node name="TrackA" type="AudioStreamPlayer" parent="."]
+bus = &"Music"
+
+[node name="TrackB" type="AudioStreamPlayer" parent="."]
+bus = &"Music"
+
+[node name="BossIntro" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2")
+bus = &"Music"
+
+[node name="BossVerse" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3")
+bus = &"Music"
+
+[node name="BossNeuro" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4")
+bus = &"Music"
+
+[node name="BossBreakdown" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5")
+bus = &"Music"
+
+[node name="BossPiano" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6")
+bus = &"Music"

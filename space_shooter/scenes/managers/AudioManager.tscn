@@ -1,0 +1,137 @@
+[gd_scene load_steps=28 format=3]
+
+[ext_resource type="Script" path="res://scripts/managers/AudioManager.cs" id="1"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/MenuHover.ogg" id="2"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/MenuSelect.ogg" id="3"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PlayerShoot.ogg" id="4"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PlayerHit.ogg" id="5"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PlayerDeath.ogg" id="6"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PlayerRespawn.ogg" id="7"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PlayerDash.ogg" id="8"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/EnemyHit.ogg" id="9"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/EnemyExplosion.ogg" id="10"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/BossWarning.ogg" id="11"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/BossShoot.ogg" id="12"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/BossExplosionBig.ogg" id="13"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/BossDefeated.ogg" id="14"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/HighScoreAchieved.ogg" id="15"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/GameOver.ogg" id="16"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpWeapon.ogg" id="17"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpShield.ogg" id="18"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpLife.ogg" id="19"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpScore.ogg" id="20"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpSpeed.ogg" id="21"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpDive.ogg" id="22"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpInvulnerability.ogg" id="23"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpLaser.ogg" id="24"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpMissile.ogg" id="25"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpClone.ogg" id="26"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/PowerUpWingtip.ogg" id="27"]
+
+[node name="AudioManager" type="Node"]
+process_mode = 3
+script = ExtResource("1")
+
+[node name="MenuHover" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2")
+bus = &"SFX"
+
+[node name="MenuSelect" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3")
+bus = &"SFX"
+
+[node name="PlayerShoot" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4")
+bus = &"SFX"
+
+[node name="PlayerHit" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5")
+bus = &"SFX"
+
+[node name="PlayerDeath" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6")
+bus = &"SFX"
+
+[node name="PlayerRespawn" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7")
+bus = &"SFX"
+
+[node name="PlayerDash" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8")
+bus = &"SFX"
+
+[node name="EnemyHit" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("9")
+bus = &"SFX"
+
+[node name="EnemyExplosion" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("10")
+bus = &"SFX"
+
+[node name="BossWarning" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("11")
+bus = &"SFX"
+
+[node name="BossShoot" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("12")
+bus = &"SFX"
+
+[node name="BossExplosionBig" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("13")
+bus = &"SFX"
+
+[node name="BossDefeated" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("14")
+bus = &"SFX"
+
+[node name="HighScoreAchieved" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("15")
+bus = &"SFX"
+
+[node name="GameOver" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("16")
+bus = &"SFX"
+
+[node name="PowerUpWeapon" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("17")
+bus = &"SFX"
+
+[node name="PowerUpShield" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("18")
+bus = &"SFX"
+
+[node name="PowerUpLife" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("19")
+bus = &"SFX"
+
+[node name="PowerUpScore" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("20")
+bus = &"SFX"
+
+[node name="PowerUpSpeed" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("21")
+bus = &"SFX"
+
+[node name="PowerUpDive" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("22")
+bus = &"SFX"
+
+[node name="PowerUpInvulnerability" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("23")
+bus = &"SFX"
+
+[node name="PowerUpLaser" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("24")
+bus = &"SFX"
+
+[node name="PowerUpMissile" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("25")
+bus = &"SFX"
+
+[node name="PowerUpClone" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("26")
+bus = &"SFX"
+
+[node name="PowerUpWingtip" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("27")
+bus = &"SFX"

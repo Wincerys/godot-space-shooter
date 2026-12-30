@@ -1,0 +1,37 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/projectiles/HomingProjectile.cs" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/24bit/HomProjc.png" id="2_texture"]
+
+[sub_resource type="Shader" id="Shader_projectile"]
+code = "shader_type canvas_item;
+void fragment() {
+	vec4 pixel = texture(TEXTURE, UV);
+	if (pixel.r > 0.9 && pixel.b > 0.9 && pixel.g < 0.1) {
+		pixel.a = 0.0;
+	}
+	COLOR = pixel * COLOR;
+}
+"
+
+[sub_resource type="ShaderMaterial" id="Material_projectile"]
+shader = SubResource("Shader_projectile")
+
+[sub_resource type="CircleShape2D" id="Shape_projectile"]
+radius = 6.0
+
+[node name="HomingProjectile" type="Area2D"]
+collision_layer = 8
+collision_mask = 1
+script = ExtResource("1_script")
+
+[node name="BulletSprite" type="Sprite2D" parent="."]
+texture_filter = 1
+material = SubResource("Material_projectile")
+scale = Vector2(2, 2)
+texture = ExtResource("2_texture")
+hframes = 4
+vframes = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Shape_projectile")

@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://s6x6ne4ctoax"]
+
+[ext_resource type="Script" uid="uid://b8d6qnvxn2tau" path="res://scripts/projectiles/Bullet.cs" id="1_48g2p"]
+[ext_resource type="Texture2D" uid="uid://dyxpflnrw5eye" path="res://assets/24bit/missile.png" id="1_yvfy2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_48g2p"]
+atlas = ExtResource("1_yvfy2")
+region = Rect2(0, 0, 16, 15)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_k5ji7"]
+atlas = ExtResource("1_yvfy2")
+region = Rect2(16, 0, 16, 15)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i2bxc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_48g2p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_k5ji7")
+}],
+"loop": true,
+"name": &"fly",
+"speed": 12.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yvfy2"]
+radius = 2.6666667
+height = 8.0
+
+[node name="Bullet" type="Area2D" unique_id=503918015]
+scale = Vector2(1.5, 1.5)
+collision_layer = 2
+collision_mask = 4
+script = ExtResource("1_48g2p")
+
+[node name="BulletSprite" type="AnimatedSprite2D" parent="." unique_id=717587631]
+sprite_frames = SubResource("SpriteFrames_i2bxc")
+animation = &"fly"
+frame_progress = 0.4013762
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1608040692]
+visible = false
+position = Vector2(0, -4)
+shape = SubResource("CapsuleShape2D_yvfy2")

@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/CloneDrone.cs" id="1"]
+[ext_resource type="Texture2D" path="res://assets/24bit/clone.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/24bit/clonejet.png" id="3"]
+
+[node name="CloneDrone" type="Node2D"]
+scale = Vector2(1.2, 1.2)
+z_index = 1
+script = ExtResource("1")
+
+[node name="CloneJet" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(0, 18)
+texture = ExtResource("3")
+hframes = 2
+
+[node name="CloneSprite" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("2")
+hframes = 4
+vframes = 5

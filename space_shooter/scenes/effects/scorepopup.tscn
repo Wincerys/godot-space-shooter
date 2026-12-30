@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dojeqr2cs60ub"]
+
+[ext_resource type="Script" uid="uid://cnd4mq1gewygm" path="res://scripts/effects/ScorePopup.cs" id="1_fae5s"]
+[ext_resource type="Theme" path="res://UI/start_menu/retro_theme.tres" id="2_theme"]
+
+[node name="ScorePopup" type="Node2D" unique_id=985831708]
+script = ExtResource("1_fae5s")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=392695654]
+offset_left = -64.0
+offset_top = -15.0
+offset_right = 64.0
+offset_bottom = 15.0
+theme = ExtResource("2_theme")
+theme_override_font_sizes/font_size = 16
+text = "+5000"
+horizontal_alignment = 1

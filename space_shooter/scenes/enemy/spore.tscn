@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://b6nfi6hg8qbih"]
+
+[ext_resource type="Script" uid="uid://x0cke3f5bpce" path="res://scripts/enemy/Spore.cs" id="1"]
+
+[sub_resource type="CircleShape2D" id="Shape_spore"]
+radius = 8.0
+
+[node name="Spore" type="Area2D" unique_id=2147198861]
+scale = Vector2(1.5, 1.5)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1")
+
+[node name="SporeSprite" type="Sprite2D" parent="." unique_id=1928106347]
+texture_filter = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1559379481]
+shape = SubResource("Shape_spore")

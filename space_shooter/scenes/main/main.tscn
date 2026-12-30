@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://b1lhdykvdweqm"]
+
+[ext_resource type="PackedScene" uid="uid://mgcn1acsh2kp" path="res://scenes/player/player.tscn" id="1_hyk8p"]
+[ext_resource type="Texture2D" uid="uid://2wyc4nseg38t" path="res://assets/24bit/galaxy2.png" id="2_iuonh"]
+[ext_resource type="Script" uid="uid://dn7bn6cfn8dbw" path="res://scripts/scenery/SceneryGenerator.cs" id="2_k2fmo"]
+[ext_resource type="Script" uid="uid://bejn0i0t2m21l" path="res://scripts/managers/LevelManager.cs" id="4_l3cfh"]
+[ext_resource type="PackedScene" path="res://UI/hud/hud.tscn" id="5_hud"]
+[ext_resource type="PackedScene" path="res://scenes/powerups/PowerUpSpawner.tscn" id="6_ow5a4"]
+[ext_resource type="PackedScene" path="res://UI/pause/pausemenu.tscn" id="7_yyfjg"]
+[ext_resource type="PackedScene" path="res://UI/transition/leveltransition.tscn" id="8_b1x3f"]
+[ext_resource type="Script" uid="uid://onow0btiw1xv" path="res://scripts/scenery/ForegroundScenery.cs" id="9_foreground"]
+[ext_resource type="PackedScene" path="res://scenes/ui/powerupstatus.tscn" id="10_a8run"]
+
+[node name="Main" type="Node2D" unique_id=1940679822]
+
+[node name="Wallpaper" type="Sprite2D" parent="." unique_id=520497739]
+position = Vector2(480, 360)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2_iuonh")
+
+[node name="SceneryLayer" type="Node2D" parent="." unique_id=656886011]
+modulate = Color(0.55, 0.55, 0.65, 1)
+script = ExtResource("2_k2fmo")
+
+[node name="Player" parent="." unique_id=1967783231 instance=ExtResource("1_hyk8p")]
+position = Vector2(478.00003, 641)
+
+[node name="ForegroundScenery" type="Node2D" parent="." unique_id=1250347069]
+script = ExtResource("9_foreground")
+
+[node name="LevelManager" type="Node2D" parent="." unique_id=1892464737]
+script = ExtResource("4_l3cfh")
+
+[node name="HUD" parent="." unique_id=1271414643 instance=ExtResource("5_hud")]
+
+[node name="PowerUpSpawner" parent="." unique_id=736517093 instance=ExtResource("6_ow5a4")]
+position = Vector2(0, -1)
+
+[node name="PauseMenu" parent="." unique_id=773863210 instance=ExtResource("7_yyfjg")]
+
+[node name="LevelTransition" parent="." unique_id=633211473 instance=ExtResource("8_b1x3f")]
+
+[node name="PowerUpStatus" parent="." unique_id=1017169918 instance=ExtResource("10_a8run")]

@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://bgeld4p77fgb7"]
+
+[ext_resource type="Script" uid="uid://cis0yod6pxjts" path="res://scripts/enemy/Boss.cs" id="1_boss"]
+[ext_resource type="Texture2D" uid="uid://cdrvrpbmw7pf1" path="res://assets/24bit/Blocks.png" id="2_body"]
+[ext_resource type="Theme" uid="uid://bvjfbxx257jjg" path="res://UI/start_menu/retro_theme.tres" id="3_theme"]
+
+[sub_resource type="StyleBoxFlat" id="Style_background"]
+bg_color = Color(0.05, 0.06, 0.12, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.8, 0.3, 0.2, 1)
+
+[sub_resource type="StyleBoxFlat" id="Style_fill"]
+bg_color = Color(0.9, 0.25, 0.15, 1)
+
+[node name="Boss" type="Area2D" unique_id=542612815]
+z_index = 2
+position = Vector2(480, 107)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_boss")
+MaxHealth = 288
+Points = 100000
+IsBoss = true
+
+[node name="BossSprite" type="Sprite2D" parent="." unique_id=1295329261]
+texture_filter = 1
+texture = ExtResource("2_body")
+region_enabled = true
+region_rect = Rect2(0, 1728, 352, 288)
+region_filter_clip_enabled = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1371031787]
+polygon = PackedVector2Array(-109, -143, 116, -143, 160, -80, 145, 15, 88, -6, 72, 37, 33, 110, -28, 111, -76, 29, -89, -6, -144, 16, -160, -80)
+disabled = true
+
+[node name="Muzzle" type="Marker2D" parent="." unique_id=983395516]
+position = Vector2(0, 146)
+
+[node name="BossHUD" type="CanvasLayer" parent="." unique_id=258264883]
+layer = 11
+
+[node name="HealthBar" type="ProgressBar" parent="BossHUD" unique_id=731832929]
+visible = false
+offset_left = 330.0
+offset_top = 38.0
+offset_right = 630.0
+offset_bottom = 56.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("Style_background")
+theme_override_styles/fill = SubResource("Style_fill")
+show_percentage = false
+
+[node name="Label" type="Label" parent="BossHUD" unique_id=172971441]
+offset_left = 330.0
+offset_top = 12.0
+offset_right = 630.0
+offset_bottom = 36.0
+theme = ExtResource("3_theme")
+theme_override_font_sizes/font_size = 16
+text = "BOSS INCOMING"
+horizontal_alignment = 1
